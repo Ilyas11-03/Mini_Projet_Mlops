@@ -16,7 +16,7 @@ def infer_columns(X: pd.DataFrame) -> Tuple[List[str], List[str]]:
     return numeric_cols, cat_cols
 
 
-def build_preprocessor(X: pd.DataFrame) -> ColumnTransformer:
+def build_preprocessor(X: pd.DataFrame) -> ColumnTransformer: # dc,d,vce;r,fv
     '''
     Prétraitement "propre" (correspond à l'exercice feature/preprocessing) :
     - numériques: imputation médiane + standardisation
